@@ -5,7 +5,7 @@ _WARNING_ For the moment you need to manually bump the npm packages :
     git describe --tags
 
     export VERSION=x.y.z
-    ( cd facade; ./bump-version.js; yarn install )
+    ( cd facade; ./bump-version.js; npm install )
     git diff
 
     git commit -am "bump facades to $VERSION"
