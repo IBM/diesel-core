@@ -1,5 +1,5 @@
 #!/bin/bash
 
-yarn && \
-yarn --cwd ts-facade build && \
-yarn --cwd ts-facade-tests test
+npm i && \
+npm -w ts-facade run build && \
+npm -w ts-facade-tests test
